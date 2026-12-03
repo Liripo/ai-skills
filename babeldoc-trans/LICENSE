@@ -1,0 +1,67 @@
+MIT License
+
+Copyright (c) 2026 Thoryn-Y
+Copyright (c) 2026 pro-translator contributors
+Copyright (c) 2026 kaixindelele
+Copyright (c) 2026 Erduo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ATTRIBUTION
+
+This folder contains software that is a modified and integrated work.
+The original code is derived from the following third-party projects:
+
+1. pro-translator
+   Copyright (c) 2026 pro-translator contributors
+   License: MIT
+   Source: https://github.com/rongxinzy/RongxinAI/tree/main/SKILLs/xindaya-translator/LICENSE
+
+2. wechat_agent_bridge_skills
+   Copyright (c) 2026 kaixindelele
+   License: MIT
+   Source: https://github.com/kaixindelele/wechat_agent_bridge_skills/blob/main/LICENSE
+
+3. erduo-skills
+   Copyright (c) 2026 Erduo
+   License: MIT
+   Source: https://github.com/rookie-ricardo/erduo-skills/blob/main/LICENSE
+
+4. chenlin-academic-paper-translator-zh (学术论文翻译师 · 中文版)
+   Source: https://skillhub.cn/skills/user_00c9b356/chenlin-academic-paper-translator-zh
+   License: Unknown / Unspecified
+   Note: The original source claims to be derived from "PDFMathTranslate (MIT)"
+   and states that the original project's MIT license is retained.
+   However, the original LICENSE file for this Skill could not be located.
+   Modified and integrated by Thoryn-Y in good faith.
+
+Modifications and integration: Copyright (c) 2026 Thoryn-Y
+
+---
+
+DISCLAIMER
+
+While portions 1–3 above are confirmed to be under the MIT License, the
+license status of portion 4 (chenlin-academic-paper-translator-zh) is
+unconfirmed. The author has made good-faith efforts to identify and comply
+with the original licensing terms but cannot guarantee accuracy due to
+incomplete information from the original source. Users are advised to
+verify the licensing status independently before redistribution.
