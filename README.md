@@ -29,3 +29,9 @@
 - [`rebuttal-guidance`](Supervisor-Skills/rebuttal-guidance/SKILL.md)
 - [`tech-paper-template`](Supervisor-Skills/tech-paper-template/SKILL.md)
 - [`vibe-research-workflow`](Supervisor-Skills/vibe-research-workflow/SKILL.md)
+
+## pstack
+
+pstack 是单独安装的 Codex 工作流插件。`poteto-mode` 根据任务调用相应的工作流，例如用 `architect` 拟定实现方案，用 `interrogate` 审查改动。
+
+通过 `pstack-claude` 插件市场安装。 [上游安装说明](https://github.com/michael-denyer/pstack-claude#one-harness-at-a-time)
